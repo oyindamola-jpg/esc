@@ -1,0 +1,96 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #6f42c1;
+    margin-bottom: 10px;
+    
+  
+
+}
+
+header p {
+    color: #666;
+}
+
+.ad-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    position: relative;
+    border-top: 5px solid #007bff; /* Primary color */
+    transition: transform 0.2s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card.highlight {
+    border-top-color: #6f42c1; /* Purple accent for diversity */
+}
+
+.brand-tag {
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #007bff;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+h2 {
+    font-size: 1.25rem;
+    margin: 10px 0 5px 0;
+}
+
+.role {
+    font-weight: 600;
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+
+.desc {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #666;
+    margin-bottom: 20px;
+    min-height: 50px;
+}
+
+.footer-info {
+    font-size: 0.8rem;
+    color: #888;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    .ad-container {
+        grid-template-columns: 1fr;
+    }
+}

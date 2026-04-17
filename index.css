@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: 0;
+   height: auto; 
+}
+
+
+marquee{
+    font-size: 50px;
+}
+
+
+header{
+    display: flex;
+
+    list-style-type: none;
+    align-items: center;
+}
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 260px;
+    font-size: 17px;
+}
+  
+
+.color{
+    background-color:bisque;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+body{
+    background-color:orange;
+}
+
+h1{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+
+table{
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+}
+
+
+.group img{
+    width: 100px;
+    height: auto;
+    margin: 20px;
+
+}
+table{
+    margin: 20px  auto; 
+}
+
+
+.picture1 img{
+    width: 270px;
+    height: auto;
+    margin: 20px;
+    
+}
+
+.picture1{
+    display: flex;
+    gap: 200px; /* space between images */
+height: auto;
+}
+
+.card{
+    text-align: center;  /* puts name under image and centers it */
+}
+
+
+.card img{
+    width: 200px;
+height: 200px;
+object-fit: cover;
+}
+
+

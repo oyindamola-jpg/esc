@@ -1,0 +1,23 @@
+*{
+    padding: 0;
+    box-sizing: 0;
+    margin: 0;
+    background-color:orange;
+}
+
+h1{
+    text-align: center;
+    background-color: bisque;
+    padding: 10px 20px;
+    border-radius:10px ;
+}
+
+
+.list{
+    text-align: center;
+}
+
+.card{
+    text-align: center;
+    margin: 20px;
+}
